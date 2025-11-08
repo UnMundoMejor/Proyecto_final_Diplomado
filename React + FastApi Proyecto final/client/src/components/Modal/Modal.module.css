@@ -1,0 +1,58 @@
+.Overlay{
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left:0;
+    background: rgba(0,0,0,0.5);
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+  
+  
+.contenedorModal{
+    overflow: scroll;
+    width: 70%;
+    height:  600px;
+    background: #fff;
+    position: relative;
+    border-radius: 5px;
+    box-shadow: rgba(100,100,111,0.2) 0px 7px 29px 0px;
+    padding: 20px;
+}
+  
+  
+.encabezadoModal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: solid 1px #E8E8E8;
+}
+  
+.encabezadoModal h3{
+    font-weight: 500px;
+    font-size: 20px;
+    color: #1766dc
+}
+
+.btnBorrar{
+    background: none;
+    color: #1766dc;
+    padding: 5px;
+    border: none;
+    position: absolute;
+    top: 20;
+    right: 0;
+}
+  
+.btnBorrar:hover{
+    background: rgba(128, 128, 128, 0.1);
+    color: #1766dc;
+    padding: 5px;
+}
+
+

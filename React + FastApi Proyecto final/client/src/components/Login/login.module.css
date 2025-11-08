@@ -1,0 +1,49 @@
+.containerLogin{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: rgb(255, 255, 255);
+    padding: 50px;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+input{
+    width: 500px;
+    padding: 20px;
+    margin: 15px;
+    border: none;
+    border-bottom: 1px solid black ;
+    background: none;
+}
+
+button{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    color: black;
+    padding: 15px;
+    width: 40%;
+}
+
+button:hover{
+    background-color: rgb(179, 251, 174);
+    border: 1px solid rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+P{
+    margin-top: 50px;
+    background-color: red;
+    padding: 20px;
+    color: white;
+    
+}
